@@ -1,10 +1,10 @@
 fn main() {
     let start = std::time::Instant::now();
-    let fib = fibonacci(44);
+    let _fib = fibonacci(44);
     let duration = start.elapsed();
 
     println!("{}ms", duration.as_millis());
-    println!("{}", fib);
+    // println!("{}", fib);
 }
 
 fn fibonacci(n: u64) -> u64 {
